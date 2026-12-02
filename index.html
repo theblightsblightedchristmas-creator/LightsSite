@@ -113,8 +113,8 @@ footer nav{position:static;background:none;border:0;backdrop-filter:none}
 <div class="season">2027 SHOW SEASON</div>
 <p><strong>Preparing for our next Christmas adventure!</strong></p>
 <p class="msg">We're getting settled in Oregon and preparing to bring The Blights B-Lighted Christmas back for the next season.</p>
-<div class="cd" role="timer" aria-label="Countdown to December 10, 2027 at 6:30 PM PST"><div><b id="d">--</b><small>Days</small></div><div><b id="h">--</b><small>Hours</small></div><div><b id="m">--</b><small>Minutes</small></div><div><b id="s">--</b><small>Seconds</small></div></div>
-<p class="cdnote" id="cdnote">Counting down to December 10, 2027 at 6:30 PM PST</p>
+<div class="cd" role="timer" aria-label="Countdown to December 3, 2027 at 6:30 PM PST"><div><b id="d">--</b><small>Days</small></div><div><b id="h">--</b><small>Hours</small></div><div><b id="m">--</b><small>Minutes</small></div><div><b id="s">--</b><small>Seconds</small></div></div>
+<p class="cdnote" id="cdnote">Counting down to December 3, 2027 at 6:30 PM PST</p>
 <div class="btns"><a class="btn p" href="#follow">Follow the Show</a><a class="btn" href="#watch">Watch Our Videos</a></div>
 </div></header>
 
@@ -208,9 +208,9 @@ NEWS.forEach(function(n){var a=el("article");a.appendChild(el("time","",n.date))
 var g=document.getElementById("gal");
 GALLERY.forEach(function(p){var f=el("figure",p.c?"c":"");if(p.src){var i=el("img");i.src=p.src;i.alt=p.t;i.loading="lazy";f.appendChild(i)}else{var d=el("div","ph");d.setAttribute("aria-hidden","true");d.textContent=p.e;f.appendChild(d)}f.appendChild(el("figcaption","",p.t));g.appendChild(f)});
 
-/* Countdown to December 10, 2027, 6:30 PM PST */
+/* Countdown to December 3, 2027, 6:30 PM PST */
 function tick(){
- var n=new Date(),t=new Date("2027-12-10T18:30:00-08:00"); /* EDIT: target date/time (Pacific Standard Time, -08:00) */
+ var n=new Date(),t=new Date("2027-12-03T18:30:00-08:00"); /* EDIT: target date/time (Pacific Standard Time, -08:00) */
  var ms=t-n;
  if(ms<=0){document.getElementById("cdnote").textContent="Show season is here! Follow us for details. 🎄";ms=0}
  var s=Math.floor(ms/1000);
